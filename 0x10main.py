@@ -1,8 +1,7 @@
 print("Welcome to the Simple Unit Converter!")
-print("Choose a conversion type:")
-print("1. Kilometers to Miles")
-print("2. Celsius to Fahrenheit")
-print("3. Grams to Pounds")
+option = input("Choose a conversion type:\n1. Kilometers to Miles\n2. Celsius to Fahrenheit\n3. Grams to Pounds\n")
+
+
 
 conversion_type = input("Enter your choice (1/2/3): ")
 
