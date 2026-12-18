@@ -1,7 +1,5 @@
-conversion_type =input("Welcome to the Simple Unit Converter! Choose a conversion type:\n1. Kilometers to Miles\n2. Celsius to Fahrenheit\n3. Grams to Pounds\nEnter your choice (1/2/3): ")
-
-
-Number = float(input("Enter the number to convert: "))
+conversion_type =input("Welcome to the simple unit converter!, "+" Choose a conversion type:, "+"1. Kilometers to Miles, "+"celsius to Fahrenheit, "+"3. Grams to Pounds, "+"Enter your choice (1/2/3): ")
+Number = float(input("Enter the value to convert: "))
 
 if conversion_type == "1":
     result = Number * 0.6213711
