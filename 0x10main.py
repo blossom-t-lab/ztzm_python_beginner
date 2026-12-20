@@ -1,5 +1,10 @@
-conversion_choice = input("Welcome to the simple unit converter! Choose a conversion type:\n1. Kilometers to Miles\n2. Celsius to Fahrenheit\n3. Grams to Pounds\nEnter your choice (1/2/3): ")
- 
+print("Welcome to the Simple Unit Converter!")
+print("Choose a conversion type:")
+print("1. Kilometers to Miles")
+print("2. Celsius to Fahrenheit")
+print("3. Grams to Pounds")
+
+conversion_choice = input("Enter your choice (1/2/3): ")
 
 if conversion_choice == "1":
     value = float(input("Enter the distance in kilometers: "))
@@ -13,3 +18,5 @@ elif conversion_choice == "3":
     value = float(input("Enter the weight in grams: "))
     result = value * 0.00220462
     print(f"{value} g is equal to {result:.2f} lbs.")
+else:
+    print("Invalid choice. Please run the program again and select 1, 2, or 3.")
