@@ -1,8 +1,8 @@
-conversion_choice = input('Welcome to the simple unit converter!\n'
-'Choose a conversion type:\n'
-'1. Kilometers to Miles\n'
-'2. Celsius to Fahrenheit\n'
-'3. Grams to Pounds\n'
+conversion_choice = input('Welcome to the simple unit converter!',
+'Choose a conversion type:',
+'1. Kilometers to Miles',
+'2. Celsius to Fahrenheit',
+'3. Grams to Pounds',
 'Enter your choice (1/2/3): ')
 
 if conversion_choice == "1":
