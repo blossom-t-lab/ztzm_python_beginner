@@ -1,10 +1,13 @@
 Student_Database = {
-    "Alice" : ['Math', 'English', 'Biology', 'Computer-science'],
-    "Bob" : ['history', 'Physics'],
-    "Charlie" : ['Economics']
+    "Alice": ["Math", "English", "Biology"],
+    "Bob": ["History", "Physics"],
+    "Charlie": ["Economics", "Chemistry", "Math"]
 }
-print(Student_Database)
-Student_Database["Alice"].remove('Computer-science')
-print(Student_Database['Alice'])
-Student_Database["Charlie"].append('Chemistry')
-print(Student_Database['Charlie'])
+
+
+Student_Database["Alice"].append("Computer Science")
+Student_Database["Charlie"].remove("Chemistry")
+for student_name, courses in Student_Database.items():
+    print(f"Student: {student_name}")
+    print(f"Courses: {', '.join(courses)}")
+    print("---")
