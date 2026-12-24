@@ -1,10 +1,10 @@
 Student_Database = {
-    "Alice" : ['art', 'math', 'science'],
-    "Bob" : ['history', 'French', 'english'],
-    "Charlie" : ['biology', 'chemistry', 'physics']
+    "Alice" : ['Math', 'English', 'Biology', 'Computer-science'],
+    "Bob" : ['history', 'Physics'],
+    "Charlie" : ['Economics']
 }
 print(Student_Database)
-Student_Database["Bob"].remove('history')
-print(Student_Database['Bob'])
-Student_Database["Charlie"].append('Computer Science')
+Student_Database["Alice"].remove('Computer-science')
+print(Student_Database['Alice'])
+Student_Database["Charlie"].append('Chemistry')
 print(Student_Database['Charlie'])
