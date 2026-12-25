@@ -11,7 +11,7 @@ Visited_cities.add("Jamaica")
 Visited_cities.remove("Sydney")
 
 # 4. Print all the cities
-print("Visited Cities:")
+print("Visited Cities)
 print(", ".join(sorted(Visited_cities)))
 
 # 5. Check if Paris is in the set
