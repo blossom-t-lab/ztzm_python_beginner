@@ -1,16 +1,21 @@
-Visited_cities = {
-    "New York", "London", "Tokyo", "Paris", "Sydney",
-}
+# Start with at least five cities
+Visited_cities = {"New York", "London", "Tokyo", "Paris", "Sydney"}
 
-Visited_cities.add('London')     # duplicate, nothing changes
-Visited_cities.add('Jamaica')
-Visited_cities.add('Atlanta')
-Visited_cities.discard('Sydney')
+# 1. Add a duplicate city (nothing changes)
+Visited_cities.add("London")
 
-print("Visited Cities:")         # change to the header your assignment wants
+# 2. Add a new city
+Visited_cities.add("Jamaica")
+
+# 3. Remove an existing city
+Visited_cities.remove("Sydney")
+
+# 4. Print all the cities
+print("Visited Cities:")
 print(", ".join(sorted(Visited_cities)))
 
-if 'Paris' in Visited_cities:
-    print("I've been to Paris")
+# 5. Check if Paris is in the set
+if "Paris" in Visited_cities:
+    print("Paris is in the set")
 else:
-    print("Will go one day")
+    print("Paris is not in the set")
