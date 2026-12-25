@@ -1,10 +1,10 @@
 Visited_cities = {
-    'England', 'Uganda', 'south africa', 'Japan','luxembourge', 'Mexico', 'Namibia', 'Germany', 'France',
+    "New York", "London", "Tokyo", "Paris", "Sydney",
 }
 
 Visited_cities.add('Jamaica')
 Visited_cities.add('Atlanta')
-Visited_cities.discard('Germany')
+Visited_cities.discard('Sydney')
 print(Visited_cities)
 if 'Paris' in Visited_cities:
     print("I've been to paris")
