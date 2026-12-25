@@ -3,7 +3,10 @@ Visited_cities = {
 }
 
 Visited_cities.add('Jamaica')
-print(f"Appended: {Visited_cities}")
-Visited_cities.remove('Germany')
-print(f"Removed: {Visited_cities}")
-print('Namibia' in Visited_cities)
+Visited_cities.add('Atlanta')
+Visited_cities.discard('Germany')
+print(Visited_cities)
+if 'Paris' in Visited_cities:
+    print("I've been to paris")
+else:
+    print("Will go oneday")
