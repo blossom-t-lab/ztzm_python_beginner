@@ -18,8 +18,6 @@ visited_cities.add("Berlin")
 
 visited_cities.discard("Sydney")
 
-
-
 # Step 5: Print all visited cities
 
 print("Cities visited:")
