@@ -1,5 +1,5 @@
 Visited_cities = {
-     'Tokyo', 'London', 'New York', 'Berlin', 'Paris'
+     'Tokyo', 'London', 'New York', 'Berlin', 'Paris',
 }
 
 Visited_cities.add('Tokyo')
