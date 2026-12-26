@@ -1,9 +1,9 @@
 Visited_cities = {
-    "New York", "London", "Tokyo", "Paris", "Sydney",
+     'Tokyo', 'London', 'New York', 'Berlin', 'Paris'
 }
 
-Visited_cities.add('Jamaica')
-Visited_cities.add('Atlanta')
+Visited_cities.add('Tokyo')
+Visited_cities.add('Berlin')
 Visited_cities.discard('Sydney')
 print("Cities visited:")
 print(", ".join(sorted(Visited_cities)))
