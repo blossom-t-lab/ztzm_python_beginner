@@ -5,7 +5,7 @@ Visited_cities = {
 Visited_cities.add('Jamaica')
 Visited_cities.add('Atlanta')
 Visited_cities.discard('Sydney')
-
+print("Cities visited:")
 print(", ".join(sorted(Visited_cities)))
 if 'Paris' in Visited_cities:
     print("I've been to paris")
