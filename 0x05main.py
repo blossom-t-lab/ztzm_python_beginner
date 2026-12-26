@@ -8,6 +8,6 @@ print("Cities visited:")
 print("\n".join(['Tokyo', 'London', 'New York', 'Berlin', 'Paris']))
 
 if 'Paris' in Visited_cities:
-    print("You've been to Paris")
+    print("You've been to Paris!")
 else:
     print("Will go one day")
