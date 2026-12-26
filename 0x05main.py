@@ -5,7 +5,6 @@ Visited_cities.add('Tokyo')
 Visited_cities.add('Berlin')
 Visited_cities.discard('Sydney')
 
-print("Cities visited")
 print("\n".join(['Tokyo', 'London', 'New York', 'Berlin', 'Paris']))
 
 if 'Paris' in Visited_cities:
