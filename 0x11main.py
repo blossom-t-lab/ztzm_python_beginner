@@ -15,7 +15,7 @@ while True:
     choice = input("Choose an option: ").strip()
 
     if choice == "1":
-        item = input("Enter item name: ").strip().title()
+        item = input("Enter item name: ").strip()
         quantity = input("Enter quantity: ").strip()
 
         if item == "":
@@ -27,7 +27,7 @@ while True:
             print(f"{item} added to cart.")
 
     elif choice == "2":
-        item = input("Enter item name to remove: ").strip().title()
+        item = input("Enter item name to remove: ").strip()
 
         if item in cart:
             del cart[item]
@@ -53,4 +53,5 @@ while True:
     else:
         print("Invalid option. Please choose 1-4.")
 
+    print("-----")
     print("-----")
