@@ -9,7 +9,6 @@ cart = {}  # item name -> quantity
 print("Welcome to MiniMart!")
 
 while True:
-    print()
     for option in menu:
         print(option)
 
