@@ -1,9 +1,12 @@
-age = 45
+age = 15  # change this to test other ages
+
 if age < 13:
- print("Ticket price: $5")
+    price = 5    # children
 elif age < 18:
- print("Ticket price: $7")
+    price = 7    # teenagers 13-17
 elif age < 65:
- print("Ticket price: $10")
+    price = 10   # adults 18-64
 else:
- print("Ticket price: $6")
+    price = 6    # seniors 65+
+
+print(f"Ticket price is ${price}.")
