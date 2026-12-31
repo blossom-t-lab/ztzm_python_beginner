@@ -53,5 +53,4 @@ while True:
     else:
         print("Invalid option. Please choose 1-4.")
 
-    print("-----")
-    print("-----")
+  
