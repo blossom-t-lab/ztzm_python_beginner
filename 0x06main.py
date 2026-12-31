@@ -1,6 +1,6 @@
 age = int(input("Enter your age: "))
 
-if age < 13:
+if age <= 13:
     print("Ticket price is $5.")
 elif age > 13 and age <= 17:
     print("Ticket price is $7.")
